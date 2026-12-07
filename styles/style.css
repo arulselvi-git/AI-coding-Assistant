@@ -1,0 +1,146 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap');
+
+/* Hide default Streamlit elements */
+#MainMenu {visibility: hidden;}
+footer {visibility: hidden;}
+header {visibility: hidden;}
+.stAppHeader {display: none;}
+
+/* Global Theme Reset */
+html, body, [class*="st-"], .stApp {
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif !important;
+    background-color: #0B0F19 !important;
+    color: #F8FAFC !important;
+}
+
+.block-container {
+    padding-top: 1.5rem !important;
+    padding-bottom: 3rem !important;
+    max-width: 1280px !important;
+}
+
+/* Glassmorphism Card Component */
+.glass-card {
+    background: rgba(15, 23, 42, 0.75) !important;
+    backdrop-filter: blur(20px) !important;
+    -webkit-backdrop-filter: blur(20px) !important;
+    border: 1px solid rgba(255, 255, 255, 0.08) !important;
+    border-radius: 16px !important;
+    padding: 24px !important;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4) !important;
+    transition: all 0.3s ease !important;
+}
+
+.glass-card:hover {
+    border-color: rgba(124, 58, 237, 0.4) !important;
+    box-shadow: 0 12px 35px rgba(37, 99, 235, 0.2) !important;
+}
+
+/* Gradient Typography */
+.gradient-text {
+    background: linear-gradient(135deg, #60A5FA 0%, #3B82F6 40%, #A855F7 80%, #EC4899 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-weight: 800;
+}
+
+.badge-purple {
+    background: rgba(124, 58, 237, 0.2);
+    color: #C084FC;
+    border: 1px solid rgba(192, 132, 252, 0.3);
+    padding: 4px 10px;
+    border-radius: 99px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.badge-blue {
+    background: rgba(37, 99, 235, 0.2);
+    color: #93C5FD;
+    border: 1px solid rgba(147, 197, 253, 0.3);
+    padding: 4px 10px;
+    border-radius: 99px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+/* Custom Large Buttons */
+div.stButton > button {
+    background: linear-gradient(135deg, #2563EB 0%, #7C3AED 100%) !important;
+    color: #FFFFFF !important;
+    border: 1px solid rgba(255, 255, 255, 0.15) !important;
+    border-radius: 12px !important;
+    padding: 0.75rem 1.75rem !important;
+    font-weight: 700 !important;
+    font-size: 15px !important;
+    letter-spacing: 0.3px !important;
+    box-shadow: 0 4px 20px rgba(37, 99, 235, 0.35) !important;
+    transition: all 0.25s ease !important;
+    width: 100%;
+}
+
+div.stButton > button:hover {
+    box-shadow: 0 6px 28px rgba(124, 58, 237, 0.5) !important;
+    transform: translateY(-2px) !important;
+    color: #FFFFFF !important;
+}
+
+/* Streamlit Inputs & Textarea */
+div.stTextInput > div > div > input,
+div.stSelectbox > div > div > div,
+div.stTextArea > div > div > textarea {
+    background-color: rgba(15, 23, 42, 0.85) !important;
+    color: #F8FAFC !important;
+    border: 1px solid rgba(255, 255, 255, 0.12) !important;
+    border-radius: 12px !important;
+    padding: 12px 16px !important;
+    font-size: 14px !important;
+}
+
+div.stTextInput > div > div > input:focus,
+div.stSelectbox > div > div > div:focus,
+div.stTextArea > div > div > textarea:focus {
+    border-color: #3B82F6 !important;
+    box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.25) !important;
+}
+
+/* Sidebar Custom Styling */
+section[data-testid="stSidebar"] {
+    background-color: #0F172A !important;
+    border-right: 1px solid rgba(255, 255, 255, 0.08) !important;
+}
+
+/* Streamlit Tabs Customization */
+.stTabs [data-baseweb="tab-list"] {
+    gap: 8px;
+    background-color: rgba(15, 23, 42, 0.7);
+    padding: 6px;
+    border-radius: 14px;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.stTabs [data-baseweb="tab"] {
+    height: 46px;
+    border-radius: 10px;
+    color: #94A3B8;
+    font-weight: 600;
+}
+
+.stTabs [aria-selected="true"] {
+    background: linear-gradient(135deg, #2563EB, #7C3AED) !important;
+    color: #FFFFFF !important;
+    font-weight: 700 !important;
+}
+
+/* Code Syntax Output Styling */
+pre, code {
+    font-family: 'JetBrains Mono', monospace !important;
+    border-radius: 12px !important;
+}
+
+div.stButton > button p {
+    white-space: nowrap !important;
+    word-break: keep-all !important;
+    overflow: hidden !important;
+    text-overflow: ellipsis !important;
+}
